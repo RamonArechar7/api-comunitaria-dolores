@@ -1,0 +1,3 @@
+# Dependencias para producción
+-r base.txt
+gunicorn==21.2.0
